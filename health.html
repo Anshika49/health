@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="helth.css">
+</head>
+<body>
+    <div class="wrap">
+<div class="small">Type symptoms or pick a condition. (Demo: not a replacement for medical advice)</div>
+</div>
+</header>
+
+
+<div class="grid">
+<aside class="sidebar">
+<h3>Common conditions (click to load details)</h3>
+<div class="disease-list" id="diseaseList"></div>
+
+
+<h3 style="margin-top:12px">Try quick symptom queries</h3>
+<div class="quick" id="quickChips"></div>
+</aside>
+
+
+<section class="chat-card">
+<div class="messages" id="messages" role="log" aria-live="polite"></div>
+
+
+<div class="controls">
+    <input type="text" id="userInput" 
+           placeholder="Describe symptoms or ask (e.g., 'I have fever and headache')" 
+           list="symptom-suggestions"
+           autocomplete="off">
+    <datalist id="symptom-suggestions"></datalist>
+    <button id="sendBtn">Send</button>
+</div>
+
+
+<div style="margin-top:8px;display:flex;gap:8px;align-items:center;justify-content:space-between">
+<div class="small">Suggestions will include typical symptoms, general precautions, and example medicines (demo only).</div>
+<button id="clearBtn" style="background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:8px;border-radius:8px;cursor:pointer">Clear chat</button>
+</div>
+<footer class="small">Medical disclaimer: This demo chatbot provides educational information only and is <strong>not</strong> a substitute for professional medical advice. Always consult a licensed healthcare provider before taking medications.</footer>
+</section>
+</div>
+</div>
+<script src="health.js" >
+
+</script>
+</body>
+</html>
